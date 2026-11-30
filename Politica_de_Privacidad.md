@@ -1,8 +1,8 @@
 # Política de Privacidad de Cursus
 
-**Versión:** 1.1
-**Última actualización:** 18 de noviembre de 2026
-**Vigencia:** a partir del 20 de noviembre de 2026
+**Versión:** 1.2
+**Última actualización:** 30 de noviembre de 2026
+**Vigencia:** a partir del 15 de diciembre de 2026
 
 > Esta es una traducción de la versión original en portugués. Si las dos difieren, prevalece la versión en portugués.
 
@@ -46,10 +46,11 @@ La LGPD exige que todo tratamiento de datos tenga una finalidad y una base legal
 | **Clases y cuaderno:** nombre y fecha de la clase, apuntes y cuaderno (texto con formato, listas y recortes), fotos y leyendas, PDF adjuntos y dibujos a mano en el iPad. Lo mismo vale para el cuaderno general de cada materia | Tú | Guardar tu historial de clases y tus apuntes | Ejecución de contrato (V) |
 | **Asistencia:** registros diarios de asistencia o falta y horarios | Tú o la Asistencia Automática | Controlar las faltas | Ejecución de contrato (V) |
 | **Lugares de clase:** nombre y coordenadas que eliges en el mapa | Tú | Mostrar el lugar y permitir la Asistencia Automática | Ejecución de contrato (V) |
-| **Planificador:** exámenes y trabajos (título, fecha, tipo, contenido, peso, dificultad), sesiones de estudio generadas, compromisos personales (título, días, horarios) y rutina diaria (horarios de despertar, dormir y de las comidas) | Tú y la propia app, que genera el plan | Armar y actualizar tu plan de estudios | Ejecución de contrato (V) |
+| **Planificador:** exámenes y trabajos (título, fecha, tipo, contenido, peso, dificultad), sesiones de estudio generadas, compromisos personales (título, días, horarios), rutina diaria (horarios de despertar, dormir y de las comidas) y ajustes de la planificación (tiempo de estudio por día, días de estudio de la semana y si el Planner está activado) | Tú y la propia app, que genera el plan | Armar y actualizar tu plan de estudios | Ejecución de contrato (V) |
+| **Objetivo y atención por materia:** dos respuestas de 1 a 3 (qué quieres de la materia y cuánta atención necesita), con la fecha de la respuesta y el historial de cambios, sin texto libre | Tú | Personalizar tu plan de estudio | Ejecución de contrato (V) |
 | **Conteo de lecturas:** cuántas veces por semestre usaste cada Lector Automático | La app | Aplicar el límite gratuito de uso | Ejecución de contrato (V) e interés legítimo (IX), para evitar abusos |
 | **Suscripción de Cursus Pro:** identificador interno de la Cuenta, plan, estado de la suscripción, fechas de compra, renovación y vencimiento, país de la tienda, identificadores de la transacción de la App Store y datos técnicos del dispositivo (versión de iOS y de la app, idioma) | App Store y RevenueCat, cuando te suscribes o abres la app con la sesión iniciada | Habilitar los beneficios de Cursus Pro, confirmar compras y restaurar la suscripción ([punto 7](#7-con-quién-compartimos-los-datos)) | Ejecución de contrato (V) |
-| **Archivos y textos enviados a los Lectores Automáticos:** foto del horario, PDF o fotos del programa, texto del criterio de evaluación | Tú | Generar el borrador que pediste, para que lo revises ([punto 6](#6-lectores-automáticos-inteligencia-artificial)) | Ejecución de contrato (V) |
+| **Archivos y textos enviados a los Lectores Automáticos:** foto del horario, PDF o fotos del programa, texto o foto del criterio de evaluación, mensajes al agente de promedio y la regla de cálculo de la materia (sin notas) | Tú | Generar el borrador que pediste, para que lo revises ([punto 6](#6-lectores-automáticos-inteligencia-artificial)) | Ejecución de contrato (V) |
 | **Ubicación del dispositivo** (solo en el dispositivo) | Sensores del iPhone, si lo permites | Asistencia Automática ([punto 5](#5-permisos-del-dispositivo)) | Consentimiento (I) |
 | **Eventos del Calendario** (solo en el dispositivo) | App Calendario de iOS, si lo conectas y lo permites | Evitar que el planificador programe estudio en horarios ocupados ([punto 5](#5-permisos-del-dispositivo)) | Consentimiento (I) |
 | **Datos de uso de la app:** eventos como pantallas abiertas y resultado de las lecturas, identificador de instalación de la app, modelo del dispositivo, versión de iOS y de la app, idioma, país o región aproximada | Google Analytics, si no lo desactivas | Entender cómo se usa la app y mejorarla ([punto 4.1](#41-google-analytics)) | Interés legítimo (IX) |
@@ -58,7 +59,7 @@ La LGPD exige que todo tratamiento de datos tenga una finalidad y una base legal
 | **Contacto con soporte:** correo, nombre y el contenido del mensaje | Tú, cuando nos escribes | Responder a tus solicitudes, incluidas las de privacidad | Ejecución de contrato (V), obligación legal (II) y ejercicio regular de derechos (VI) |
 | **Registro de eliminación de cuenta:** identificador interno, estado de la solicitud y fechas, sin nombre ni correo | Generado cuando eliminas la Cuenta | Garantizar que la eliminación se completó e impedir que sesiones antiguas vuelvan a crear datos | Interés legítimo (IX) y ejercicio regular de derechos (VI) |
 
-**Lo que no recopilamos:** CPF (número de identificación fiscal de Brasil), teléfono, fecha de nacimiento, foto de perfil, contactos, audio, datos de pago ni el identificador de publicidad (IDFA). La app no pide permiso para rastrearte, y los anuncios funcionan sin el IDFA. Los eventos del Calendario, si lo conectas, se leen solo en el dispositivo y no llegan a nuestros servidores.
+**Lo que no recopilamos:** CPF (número de identificación fiscal de Brasil), teléfono, fecha de nacimiento, foto de perfil, contactos, audio, datos de pago ni el identificador de publicidad (IDFA). La app no pide permiso para rastrearte, y los anuncios funcionan sin el IDFA. Los eventos del Calendario, si lo conectas, se leen solo en el dispositivo y no llegan a nuestros servidores, salvo el título y la fecha de un evento que elijas importar como evaluación.
 
 **Datos sensibles:** Cursus no pide datos sensibles (art. 5, II, de la LGPD), como salud, religión, opinión política, origen racial, vida sexual o biometría. Como los apuntes, leyendas y títulos de compromisos son campos libres, te pedimos que **no** escribas datos sensibles en ellos. Si lo haces, se tratarán solo para guardar y mostrarte ese contenido.
 
@@ -121,17 +122,18 @@ Cursus solo pide acceso a funciones del iPhone cuando usas la función que lo ne
   - Cuando conectas el Calendario, iOS pide acceso a tus eventos, y eliges qué calendarios puede tener en cuenta Cursus.
   - La app lee los eventos de esos calendarios **solo en el dispositivo**, para no programar sesiones de estudio en horarios ocupados. El planificador usa solo el inicio y el fin de cada evento.
   - **Los eventos no se envían a nuestros servidores.** Solo el plan de estudios resultante queda guardado en tu Cuenta.
+  - Si eliges importar un evento que parece una evaluación, la app copia **solo su título y su fecha** a la materia, en tu Cuenta. Esto solo ocurre por una acción tuya, evento por evento. Las marcas de “completado” e “ignorado” de los eventos quedan solo en el dispositivo.
   - Puedes desconectar el Calendario en la app o revocar el permiso en los Ajustes en cualquier momento.
 - **Notificaciones**: para avisarte de faltas registradas automáticamente. Estas notificaciones se generan en el propio dispositivo.
 
 ## 6. Lectores Automáticos (inteligencia artificial)
 
-Los Lectores Automáticos convierten una foto del horario de clases, el programa de la materia (PDF o fotos) o el texto del criterio de evaluación en un borrador que revisas antes de guardar.
+Los Lectores Automáticos convierten una foto del horario de clases o el programa de la materia (PDF o fotos) en un borrador que revisas antes de guardar. Con Cursus Pro, el agente de promedio conversa contigo para armar y ajustar la regla de cálculo de la nota, a partir del criterio de evaluación que pegues, fotografíes o describas.
 
 - **Solo cuando lo pides.** La pantalla de cada Lector indica que la lectura se hace con la inteligencia artificial de Google. No se envía nada sin que elijas un archivo o texto y pidas la lectura; si no quieres enviar nada, basta con no usar los Lectores.
-- **Qué se envía:** solo el archivo o texto que elijas y una referencia de fecha (el año del período o la fecha de hoy), que ayuda a interpretar fechas escritas sin año. No enviamos tu nombre, tu correo ni otros datos de tu Cuenta.
+- **Qué se envía:** solo el archivo o texto que elijas y una referencia de fecha (el año del período o la fecha de hoy), que ayuda a interpretar fechas escritas sin año. En el agente de promedio, también se envían el idioma de la app, los mensajes de la conversación y la regla de cálculo actual de la materia (el nombre, la fecha y el valor de cada evaluación). **Tus notas no se envían.** No enviamos tu nombre, tu correo ni otros datos de tu Cuenta.
 - **Quién lo procesa:** el envío va a un servicio nuestro alojado en **Google Cloud, en los Estados Unidos**, que usa el modelo de inteligencia artificial **Google Gemini** a través de **Vertex AI**, el servicio de IA de Google Cloud. Usamos la modalidad paga y contratada del servicio, en la que Google se compromete a **no usar tu contenido para entrenar sus modelos**. Google puede conservar registros técnicos por un tiempo limitado, solo para prevenir abusos y cumplir la ley.
-- **Qué guardamos:** Cursus **no almacena** el archivo enviado. Se procesa y se descarta. Solo queda guardado lo que confirmes en el borrador, como las materias, los horarios y los temas, además del conteo de lecturas del semestre.
+- **Qué guardamos:** Cursus **no almacena** el archivo enviado. Se procesa y se descarta. La conversación con el agente de promedio no queda en nuestros servidores: los últimos mensajes se guardan solo en tu dispositivo, para que sigas donde lo dejaste, y desaparecen si borras la conversación o la app. En tu Cuenta solo queda guardado lo que confirmes en el borrador, como las materias, los horarios, los temas y la regla de cálculo de la nota que apliques, además del conteo de lecturas del semestre.
 - **Revisión humana y decisiones automatizadas:** el resultado es solo una sugerencia. No toma decisiones sobre ti.
 - **No envíes** documentos con datos de otras personas, documentos de identidad ni información de salud.
 
@@ -144,7 +146,7 @@ Los Lectores Automáticos convierten una foto del horario de clases, el programa
 | **Google** (Firebase y Google Cloud) | Inicio de sesión, base de datos (Cloud Firestore), almacenamiento de fotos, PDF y dibujos (Cloud Storage), configuración remota (Remote Config), servidores de los Lectores Automáticos y del proceso de eliminación de cuenta | Cuenta, datos académicos, cuaderno, fotos, PDF, dibujos, datos técnicos | Base de datos, archivos y eliminación de cuenta: **Brasil** (São Paulo). Autenticación y Lectores Automáticos: **Estados Unidos**. Configuración remota: infraestructura global de Google |
 | **Google** (Google Analytics para Firebase) | Estadísticas de uso, si no lo desactivas | Datos de uso del [punto 4.1](#41-google-analytics) | Estados Unidos y otros países |
 | **Google** (AdMob) | Exhibición de anuncios no personalizados. Actúa como responsable independiente | Datos de los anuncios del [punto 4.2](#42-anuncios-google-admob) | Estados Unidos y otros países |
-| **Google** (Gemini, a través de Vertex AI) | Inteligencia artificial de los Lectores Automáticos, solo cuando usas un Lector | Archivo o texto enviado | Estados Unidos |
+| **Google** (Gemini, a través de Vertex AI) | Inteligencia artificial de los Lectores Automáticos y del agente de promedio, solo cuando usas uno de ellos | Archivo, texto o mensaje enviado y la regla de cálculo de la materia (sin notas) | Estados Unidos |
 | **RevenueCat** | Gestión de las suscripciones de Cursus Pro: confirma la compra con Apple e informa a la app si la suscripción está activa | Datos de la suscripción del [punto 2](#2-qué-datos-tratamos-para-qué-y-con-qué-base-legal), vinculados al identificador interno de la Cuenta. No recibe nombre, correo ni datos de pago | Estados Unidos |
 | **Apple** | Iniciar sesión con Apple, distribución por la App Store y venta de Cursus Pro | Datos de inicio de sesión. Apple trata los datos de la App Store y del pago como responsable independiente, según su propia política | Según la política de Apple |
 

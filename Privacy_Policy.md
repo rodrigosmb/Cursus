@@ -1,8 +1,8 @@
 # Cursus Privacy Policy
 
-**Version:** 1.1
-**Last updated:** November 18, 2026
-**Effective:** from November 20, 2026
+**Version:** 1.2
+**Last updated:** November 30, 2026
+**Effective:** from December 15, 2026
 
 > This is a translation of the original Portuguese version. If the two differ, the Portuguese version prevails.
 
@@ -46,10 +46,11 @@ The LGPD requires every processing of data to have a purpose and a legal basis (
 | **Classes and notebook:** class name and date, notes and notebook (formatted text, lists and clippings), photos and captions, attached PDFs and hand drawings on iPad. The same applies to each course's general notebook | You | Keep your class history and your notes | Performance of a contract (V) |
 | **Attendance:** daily records of attendance or absence and times | You or Automatic Attendance | Track absences | Performance of a contract (V) |
 | **Class locations:** name and coordinates you choose on the map | You | Show the location and enable Automatic Attendance | Performance of a contract (V) |
-| **Planner:** exams and assignments (title, date, type, content, weight, difficulty), generated study sessions, personal appointments (title, days, times) and daily routine (wake-up, bedtime and meal times) | You and the app itself, which generates the plan | Build and update your study plan | Performance of a contract (V) |
+| **Planner:** exams and assignments (title, date, type, content, weight, difficulty), generated study sessions, personal appointments (title, days, times), daily routine (wake-up, bedtime and meal times) and planning settings (study time per day, study days of the week and whether the Planner is on) | You and the app itself, which generates the plan | Build and update your study plan | Performance of a contract (V) |
+| **Goal and attention per course:** two answers from 1 to 3 (what you want from the course and how much attention it needs), with the date of the answer and the history of changes, no free text | You | Personalize your study plan | Performance of a contract (V) |
 | **Reading count:** how many times per semester you used each Auto Reader | The app | Apply the free usage limit | Performance of a contract (V) and legitimate interest (IX), to prevent abuse |
 | **Cursus Pro subscription:** Account's internal identifier, plan, subscription status, purchase, renewal and expiration dates, store country, App Store transaction identifiers and technical device data (iOS and app version, language) | App Store and RevenueCat, when you subscribe or open the app signed in | Unlock the Cursus Pro benefits, confirm purchases and restore the subscription ([item 7](#7-who-we-share-data-with)) | Performance of a contract (V) |
-| **Files and texts sent to the Auto Readers:** photo of the schedule, PDF or photos of the syllabus, text of the grading criteria | You | Generate the draft you asked for, for you to review ([item 6](#6-auto-readers-artificial-intelligence)) | Performance of a contract (V) |
+| **Files and texts sent to the Auto Readers:** photo of the schedule, PDF or photos of the syllabus, text or photo of the grading criteria, messages to the grade agent and the course's grading rule (without grades) | You | Generate the draft you asked for, for you to review ([item 6](#6-auto-readers-artificial-intelligence)) | Performance of a contract (V) |
 | **Device location** (on the device only) | iPhone sensors, if you allow it | Automatic Attendance ([item 5](#5-device-permissions)) | Consent (I) |
 | **Calendar events** (on the device only) | iOS Calendar app, if you connect and allow it | Keep the planner from scheduling study during busy times ([item 5](#5-device-permissions)) | Consent (I) |
 | **App usage data:** events such as screens opened and reading results, app installation identifier, device model, iOS and app version, language, approximate country or region | Google Analytics, unless you turn it off | Understand how the app is used and improve it ([item 4.1](#41-google-analytics)) | Legitimate interest (IX) |
@@ -58,7 +59,7 @@ The LGPD requires every processing of data to have a purpose and a legal basis (
 | **Support contact:** email, name and message content | You, when you write to us | Answer your requests, including privacy requests | Performance of a contract (V), legal obligation (II) and regular exercise of rights (VI) |
 | **Account deletion record:** internal identifier, request status and dates, without name or email | Generated when you delete the Account | Make sure deletion was completed and prevent old sessions from recreating data | Legitimate interest (IX) and regular exercise of rights (VI) |
 
-**What we do not collect:** CPF (Brazilian tax ID), phone number, date of birth, profile photo, contacts, audio, payment data or the advertising identifier (IDFA). The app does not ask for permission to track you, and the ads work without the IDFA. Calendar events, if you connect them, are read on the device only and never reach our servers.
+**What we do not collect:** CPF (Brazilian tax ID), phone number, date of birth, profile photo, contacts, audio, payment data or the advertising identifier (IDFA). The app does not ask for permission to track you, and the ads work without the IDFA. Calendar events, if you connect them, are read on the device only and never reach our servers, except the title and date of an event you choose to import as an assessment.
 
 **Sensitive data:** Cursus does not ask for sensitive data (LGPD, art. 5, II), such as health, religion, political opinion, racial origin, sex life or biometrics. Since notes, captions and appointment titles are free-text fields, we ask you **not** to write sensitive data in them. If you do, it will be handled only to store and show that content to you.
 
@@ -121,17 +122,18 @@ Cursus only asks for access to iPhone features when you use the function that ne
   - When you connect the Calendar, iOS asks for access to your events, and you choose which calendars Cursus may take into account.
   - The app reads events from these calendars **only on the device**, so it does not schedule study sessions during busy times. The planner uses only the start and end of each event.
   - **Events are not sent to our servers.** Only the resulting study plan is saved in your Account.
+  - If you choose to import an event that looks like an assessment, the app copies **only its title and date** to the course, in your Account. This only happens through your own action, event by event. The “completed” and “ignored” marks on events stay on the device only.
   - You can disconnect the Calendar in the app or revoke the permission in Settings at any time.
 - **Notifications**: to let you know about absences recorded automatically. These notifications are generated on the device itself.
 
 ## 6. Auto Readers (artificial intelligence)
 
-The Auto Readers turn a photo of the class schedule, the syllabus (PDF or photos) or the text of the grading criteria into a draft that you review before saving.
+The Auto Readers turn a photo of the class schedule or the syllabus (PDF or photos) into a draft that you review before saving. With Cursus Pro, the grade agent chats with you to set up and adjust the rule used to calculate your grade, from the grading criteria you paste, photograph or describe.
 
 - **Only when you ask.** Each Reader's screen states that the reading is done with Google's artificial intelligence. Nothing is sent unless you choose a file or text and request the reading; if you do not want to send anything, just do not use the Readers.
-- **What is sent:** only the file or text you choose and a date reference (the year of the term or today's date), which helps interpret dates written without a year. We do not send your name, your email or any other data from your Account.
+- **What is sent:** only the file or text you choose and a date reference (the year of the term or today's date), which helps interpret dates written without a year. For the grade agent, the app's language, the chat messages and the course's current grading rule (the name, date and value of each assessment) are also sent. **Your grades are not sent.** We do not send your name, your email or any other data from your Account.
 - **Who processes it:** the request goes to a service of ours hosted on **Google Cloud, in the United States**, which uses the **Google Gemini** artificial intelligence model through **Vertex AI**, Google Cloud's AI service. We use the paid, contracted version of the service, under which Google commits **not to use your content to train its models**. Google may keep technical logs for a limited time, only to prevent abuse and comply with the law.
-- **What we keep:** the file sent is **not stored** by Cursus. It is processed and discarded. Only what you confirm in the draft is saved, such as courses, times and topics, plus the semester's reading count.
+- **What we keep:** the file sent is **not stored** by Cursus. It is processed and discarded. The chat with the grade agent is not kept on our servers: the latest messages are saved only on your device, so you can pick up where you left off, and they are gone if you delete the chat or the app. Your Account only keeps what you confirm in the draft is saved, such as courses, times, topics and the grading rule you apply, plus the semester's reading count.
 - **Human review and automated decisions:** the result is only a suggestion. It does not make decisions about you.
 - **Do not send** documents with other people's data, identity documents or health information.
 
@@ -144,7 +146,7 @@ The Auto Readers turn a photo of the class schedule, the syllabus (PDF or photos
 | **Google** (Firebase and Google Cloud) | Sign-in, database (Cloud Firestore), storage of photos, PDFs and drawings (Cloud Storage), remote configuration (Remote Config), servers for the Auto Readers and the account deletion process | Account, academic data, notebook, photos, PDFs, drawings, technical data | Database, files and account deletion: **Brazil** (São Paulo). Authentication and Auto Readers: **United States**. Remote configuration: Google's global infrastructure |
 | **Google** (Google Analytics for Firebase) | Usage statistics, unless you turn it off | Usage data in [item 4.1](#41-google-analytics) | United States and other countries |
 | **Google** (AdMob) | Display of non-personalized ads. Acts as an independent controller | Ad data in [item 4.2](#42-ads-google-admob) | United States and other countries |
-| **Google** (Gemini, through Vertex AI) | Artificial intelligence for the Auto Readers, only when you use a Reader | File or text sent | United States |
+| **Google** (Gemini, through Vertex AI) | Artificial intelligence for the Auto Readers and the grade agent, only when you use one of them | File, text or message sent and the course's grading rule (without grades) | United States |
 | **RevenueCat** | Management of Cursus Pro subscriptions: confirms the purchase with Apple and tells the app whether the subscription is active | Subscription data from [item 2](#2-what-data-we-handle-why-and-on-what-legal-basis), linked to the Account's internal identifier. It does not receive name, email or payment data | United States |
 | **Apple** | Sign in with Apple, distribution through the App Store and sale of Cursus Pro | Sign-in data. Apple handles App Store and payment data as an independent controller, under its own policy | Under Apple's policy |
 

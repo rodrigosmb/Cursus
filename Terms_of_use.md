@@ -1,8 +1,8 @@
 # Cursus Terms of Use
 
-**Version:** 1.1
-**Last updated:** November 18, 2026
-**Effective:** from November 20, 2026
+**Version:** 1.2
+**Last updated:** November 30, 2026
+**Effective:** from December 15, 2026
 
 > This is a translation of the original Portuguese version. If the two differ, the Portuguese version prevails (item 17.4).
 
@@ -25,7 +25,7 @@ Cursus is developed and maintained by an independent team, referred to here as "
 - **User** or **you:** the person who accesses or uses the Platform.
 - **Account:** the registration made with "Sign in with Apple" or "Sign in with Google".
 - **User Content:** everything you enter into the Platform, such as courses, grades, absences, notes and notebooks, class photos, PDFs and drawings, appointments and files sent to the Auto Readers.
-- **Auto Readers:** the features that use artificial intelligence to read a photo of the class schedule, the syllabus (PDF or photos) and the text of the grading criteria, and turn them into a draft you review.
+- **Auto Readers:** the features that use artificial intelligence to read a photo of the class schedule and the syllabus (PDF or photos) and turn them into a draft you review. This includes Cursus Pro's grade agent, which sets up and adjusts through chat the rule used to calculate your grade, from the criteria you paste, photograph or describe.
 - **Automatic Attendance:** the optional feature that uses the device's location to record attendance or absence depending on whether you are at the class location.
 
 ## 3. Acceptance
@@ -54,7 +54,7 @@ Cursus is developed and maintained by an independent team, referred to here as "
 
 5.3. **Cursus is not an official system of your educational institution.** Grades, averages, absences, deadlines and forecasts shown in the app are for your personal organization. The official records are those of your institution. Always check the official information before making academic decisions.
 
-5.4. **Cursus Pro (optional subscription).** While active, Cursus Pro unlocks unlimited readings in the schedule, syllabus and grading criteria Auto Readers, and the use of the app without ads. We may add other benefits; those already in the plan are not removed during a period already paid for.
+5.4. **Cursus Pro (optional subscription).** While active, Cursus Pro unlocks unlimited readings in the schedule and syllabus Auto Readers, the grade agent, which sets up and adjusts through chat grading rules beyond simple and weighted averages (such as points, exams and bonuses), and the use of the app without ads. If the subscription ends, the grade of courses with an agent rule stays locked until you subscribe again; the rule stays saved, and switching it to a simple or weighted average remains available. We may add other benefits; those already in the plan are not removed during a period already paid for.
 
 a) **Requires an Account, and applies to one Account at a time.** Cursus Pro can only be subscribed to with a Cursus Account: the benefits apply while you are signed in to that Account, on any device. If you sign in to another Cursus Account with the same Apple account and use *Restore* on the Cursus Pro screen, the subscription moves to that Account and no longer applies to the previous one. On a new device, sign in to the same Account and, if needed, use *Restore*.
 

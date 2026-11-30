@@ -1,8 +1,8 @@
 # Termos de Uso do Cursus
 
-**Versão:** 1.1
-**Última atualização:** 18 de novembro de 2026
-**Vigência:** a partir de 20 de novembro de 2026
+**Versão:** 1.2
+**Última atualização:** 30 de novembro de 2026
+**Vigência:** a partir de 15 de dezembro de 2026
 
 Estes Termos de Uso ("Termos") regulam o uso do Cursus. Leia com atenção. Para usar o Cursus com uma conta, você precisa aceitar estes Termos e declarar que leu a nossa [Política de Privacidade](Politica_de_privacidade.md), que explica como tratamos os seus dados pessoais e faz parte destes Termos.
 
@@ -23,7 +23,7 @@ O Cursus é desenvolvido e mantido por uma equipe independente, chamada aqui de 
 - **Usuário** ou **você:** a pessoa que acessa ou usa a Plataforma.
 - **Conta:** o cadastro feito com "Iniciar sessão com a Apple" ou "Fazer login com o Google".
 - **Conteúdo do Usuário:** tudo o que você insere na Plataforma, como matérias, notas, faltas, anotações e cadernos, fotos, PDFs e desenhos de aula, compromissos e arquivos enviados aos Leitores Automáticos.
-- **Leitores Automáticos:** os recursos que usam inteligência artificial para ler a foto da grade horária, o plano de ensino (PDF ou fotos) e o texto do critério de média e transformá-los num rascunho que você revisa.
+- **Leitores Automáticos:** os recursos que usam inteligência artificial para ler a foto da grade horária e o plano de ensino (PDF ou fotos) e transformá-los num rascunho que você revisa. Inclui o agente de média do Cursus Pro, que monta e ajusta por conversa a regra de cálculo da nota a partir do critério que você colar, fotografar ou descrever.
 - **Presença Automática:** o recurso opcional que usa a localização do aparelho para registrar presença ou falta quando você está, ou não, no local da aula.
 
 ## 3. Aceite
@@ -52,7 +52,7 @@ O Cursus é desenvolvido e mantido por uma equipe independente, chamada aqui de 
 
 5.3. **O Cursus não é um sistema oficial da sua instituição de ensino.** Notas, médias, faltas, prazos e previsões que aparecem no app servem para a sua organização pessoal. Os registros oficiais são os da sua instituição. Confira sempre as informações oficiais antes de tomar decisões acadêmicas.
 
-5.4. **Cursus Pro (assinatura opcional).** O Cursus Pro libera, enquanto estiver ativo, leituras sem limite nos Leitores Automáticos de grade, de plano de desenvolvimento e de critério da média, e o uso do app sem anúncios. Podemos incluir outros benefícios; os que já estão no plano não são retirados durante um período já pago.
+5.4. **Cursus Pro (assinatura opcional).** O Cursus Pro libera, enquanto estiver ativo, leituras sem limite nos Leitores Automáticos de grade e de plano de desenvolvimento, o agente de média, que monta e ajusta por conversa regras de cálculo da nota além da média simples e ponderada (como soma de pontos, exame e bônus), e o uso do app sem anúncios. Se a assinatura acabar, a média das matérias com regra do agente fica bloqueada até você assinar de novo; a regra continua guardada, e trocá-la por uma média simples ou ponderada continua liberado. Podemos incluir outros benefícios; os que já estão no plano não são retirados durante um período já pago.
 
 a) **Exige uma Conta, e vale em uma Conta por vez.** O Cursus Pro só pode ser assinado com uma Conta do Cursus: os benefícios valem enquanto você estiver conectado nessa Conta, em qualquer aparelho. Se você entrar em outra Conta do Cursus com a mesma conta Apple e usar *Restaurar* na tela do Cursus Pro, a assinatura passa para essa Conta e deixa de valer na anterior. Num aparelho novo, entre na mesma Conta e, se preciso, use *Restaurar*.
 
