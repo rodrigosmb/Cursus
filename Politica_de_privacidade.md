@@ -20,6 +20,7 @@ Ela vale para o aplicativo Cursus para iPhone, iPad e Mac e, quando estiver disp
 - Se você assinar o **Cursus Pro**, a compra é feita pela App Store e a Apple trata o pagamento. A RevenueCat, que gerencia as assinaturas para nós, recebe só o identificador interno da sua Conta e os dados da assinatura, **nunca os dados do cartão** ([item 7](#7-com-quem-compartilhamos)).
 - A **Presença Automática** usa a sua localização **apenas no aparelho**. A sua posição não é enviada para nós.
 - Se você conectar o **Calendário** do aparelho ao planejador, os eventos são lidos **apenas no aparelho**, para evitar conflito de horários. Eles não são enviados para nós.
+- O **Planner** pode aprender com o seu ritmo de estudo, quando esse recurso estiver liberado. Você pode desligar essa adaptação, e os seus números só se juntam aos de outros estudantes **se você ligar essa opção** ([item 2.1](#21-como-o-planner-aprende-com-o-seu-ritmo)).
 - Você pode **excluir a sua conta e todos os dados dos nossos servidores** pelo próprio app, a qualquer momento.
 - O Cursus é para **maiores de 18 anos**.
 
@@ -47,6 +48,10 @@ A LGPD exige que todo tratamento de dados tenha uma finalidade e uma base legal 
 | **Planejador:** provas e trabalhos (título, data, tipo, conteúdo, peso, dificuldade), sessões de estudo geradas, compromissos pessoais (título, dias, horários), rotina diária (horários de acordar, dormir e das refeições) e ajustes do planejamento (tempo de estudo por dia, dias da semana de estudo e se o Planner está ligado) | Você e o próprio app, que gera o plano | Montar e atualizar o seu plano de estudos | Execução de contrato (V) |
 | **Objetivo e atenção por disciplina:** duas respostas de 1 a 3 (o que você quer da disciplina e quanta atenção ela precisa), com a data da resposta e o histórico de mudanças, sem texto livre | Você | Personalizar o seu plano de estudos | Execução de contrato (V) |
 | **Conquistas** (quando o recurso estiver liberado no seu app): as que você ganhou, com o semestre, a data e a cidade de cada uma, e se você já a abriu; e o que o app precisa lembrar para conceder cada uma só uma vez: a data em que as conquistas começaram a contar para você, o que você já tinha cumprido nesse dia, a última previsão de nota de cada disciplina e a data de um ajuste de hábito de estudo | O próprio app, a partir dos seus dados acadêmicos e do planejador | Reconhecer o seu avanço e mostrar a sua coleção nos seus aparelhos | Execução de contrato (V) |
+| **Faculdade e curso** (opcional, quando o recurso estiver liberado): a faculdade e o curso que você escolhe na lista do Censo da Educação Superior (INEP) ou digita, ou que você está no pré-vestibular ou em outro tipo de curso | Você | Mostrar no seu perfil, começar o Planner com o ritmo típico de quem faz um curso como o seu e escolher a primeira cidade das conquistas | Execução de contrato (V) |
+| **Registros do Planner** (quando o recurso estiver liberado): quando uma sessão sugerida apareceu para você, com horário, duração e quanto o dia estava cheio; quando o recálculo trocou uma sessão; quando você moveu ou mudou a duração de uma, com o antes e o depois; e, por dia, quantos minutos livres havia e se havia meta aberta ou prova perto. Sem títulos, nomes de matérias ou texto livre | O próprio app | Aprender o seu ritmo de estudo ([item 2.1](#21-como-o-planner-aprende-com-o-seu-ritmo)) | Execução de contrato (V) |
+| **Perfil de ritmo** (quando o recurso estiver liberado): quanto você costuma estudar por dia, em que dias e horários mais conclui, com que antecedência começa antes das provas e como lida com sessões longas e dias cheios | Calculado nos nossos servidores, a partir dos registros do Planner, das sessões concluídas e das suas provas | Ajustar o plano de estudos a você e mostrar o que o app entendeu | Execução de contrato (V) |
+| **Cálculo com outros estudantes** (só se você ligar *Ajude a melhorar o Planner*): o seu curso e números dos seus estudos, sob um código sorteado, sem nome, e-mail, matérias, títulos ou datas exatas | O app e os nossos servidores | Calcular médias de grupos e melhorar o Planner para todos ([item 2.1](#21-como-o-planner-aprende-com-o-seu-ritmo)) | Consentimento (I) |
 | **Contagem de leituras:** quantas vezes por semestre você usou cada Leitor Automático | O app | Aplicar o limite gratuito de uso | Execução de contrato (V) e legítimo interesse (IX), para evitar abuso |
 | **Assinatura do Cursus Pro:** identificador interno da Conta, plano, situação da assinatura, datas de compra, renovação e expiração, país da loja, identificadores da transação da App Store e dados técnicos do aparelho (versão do sistema e do app, idioma) | App Store e RevenueCat, quando você assina ou abre o app logado | Liberar os benefícios do Cursus Pro, confirmar compras e restaurar a assinatura ([item 7](#7-com-quem-compartilhamos)) | Execução de contrato (V) |
 | **Arquivos e textos enviados aos Leitores Automáticos:** foto da grade, PDF ou fotos do plano de ensino, texto ou foto do critério de média, mensagens ao agente de média e a regra de cálculo da matéria (sem notas) | Você | Gerar o rascunho que você pediu, para você revisar ([item 6](#6-leitores-automáticos-inteligência-artificial)) | Execução de contrato (V) |
@@ -67,6 +72,16 @@ A LGPD exige que todo tratamento de dados tenha uma finalidade e uma base legal 
 **Dados de terceiros:** se você inserir dados de outras pessoas, como o nome de um professor ou a foto de um quadro com rostos, você é responsável por ter o direito de fazer isso. Use esses dados só para o seu estudo pessoal.
 
 **Compartilhar conquistas:** a imagem é montada no seu aparelho. A de uma conquista leva o título e o texto dela; a do semestre, as conquistas ganhas e o total de sessões e de horas de estudo. Nenhuma leva o seu nome, notas, disciplinas ou faltas. Ela só sai do aparelho se você tocar em compartilhar e escolher um destino, e não é enviada a nós.
+
+### 2.1 Como o Planner aprende com o seu ritmo
+
+Este recurso é liberado aos poucos: enquanto ele não aparecer no seu app, nada deste item é feito.
+
+- **O seu perfil de ritmo** é calculado nos nossos servidores no Brasil, a partir só dos seus dados, e é refeito cerca de uma vez por semana. Ele muda quanto estudo o Planner põe em cada dia e em que horários. Você vê o que o app entendeu em *Planner → Planejamento → Seu ritmo*.
+- **Você controla.** Na mesma tela, dá para mudar a intensidade, recomeçar o aprendizado ou desligar *Adaptar ao meu ritmo*. Desligado, o plano volta a usar só o que você declarou, o servidor deixa de calcular o perfil e não envia nada novo ao cálculo em grupo. Os registros do Planner continuam guardados na sua Conta.
+- **Grupo de comparação.** Para saber se a adaptação ajuda mesmo, algumas Contas podem ficar por um tempo com o plano sem mudança, e o Planner pode sugerir um pouco mais de estudo em um dia da semana sorteado.
+- **Cálculo com outros estudantes** (*Perfil → Privacidade → Ajude a melhorar o Planner*) vem **desligado** e só usa o que acontecer depois que você ligar. Vão o código do seu curso e da faculdade e números sobre os seus dias e sessões de estudo, datados só pela semana e pelo dia da semana: minutos sugeridos e estudados, faixa de tempo livre, período do dia, duração, ajustes, antecedência das provas e se você concluiu. A equipe faz esse cálculo com uma cópia temporária desses arquivos, apagada em seguida. O que volta para o app são médias de grupos com **10 pessoas ou mais**, que não identificam ninguém.
+- **Sair** é na mesma chave: o seu arquivo é apagado na rodada diária seguinte e fica fora dos próximos cálculos. Médias já calculadas não são refeitas.
 
 ## 3. Dados guardados no seu aparelho
 
@@ -123,7 +138,7 @@ O Cursus só pede acesso a recursos do aparelho quando você usa a função que 
 - **Calendário**, para o planejador (opcional):
   - Quando você conecta o Calendário, o sistema pede acesso aos seus eventos, e você escolhe quais agendas o Cursus pode considerar.
   - O app lê os eventos dessas agendas **apenas no aparelho**, para não marcar sessões de estudo em horários ocupados. O planejador usa só o início e o fim de cada evento.
-  - **Os eventos não são enviados aos nossos servidores.** Só o plano de estudos resultante fica salvo na sua Conta.
+  - **Os eventos não são enviados aos nossos servidores.** Na sua Conta ficam o plano de estudos resultante e, quando o Planner estiver aprendendo o seu ritmo, o total de minutos livres de cada dia, sem os eventos ([item 2.1](#21-como-o-planner-aprende-com-o-seu-ritmo)).
   - Se você escolher importar um evento que parece uma avaliação, o app copia **só o título e a data** dele para a disciplina, na sua Conta. Isso só acontece por uma ação sua, evento a evento. As marcas de “concluído” e de “ignorado” dos eventos ficam apenas no aparelho.
   - Você pode desconectar o Calendário no app ou revogar a permissão nos Ajustes a qualquer momento.
 - **Notificações**: para avisar sobre faltas registradas automaticamente. Essas notificações são geradas no próprio aparelho.
@@ -145,7 +160,7 @@ Os Leitores Automáticos transformam uma foto da grade horária ou o plano de en
 
 | Parceiro | Serviço | Dados | Onde |
 |---|---|---|---|
-| **Google** (Firebase e Google Cloud) | Login, banco de dados (Cloud Firestore), armazenamento de fotos, PDFs e desenhos (Cloud Storage), configuração remota (Remote Config), servidores dos Leitores Automáticos e do processo de exclusão de conta | Conta, dados acadêmicos, caderno, fotos, PDFs, desenhos, dados técnicos | Banco de dados, arquivos e exclusão de conta: **Brasil** (São Paulo). Autenticação e Leitores Automáticos: **Estados Unidos**. Configuração remota: infraestrutura global do Google |
+| **Google** (Firebase e Google Cloud) | Login, banco de dados (Cloud Firestore), armazenamento de fotos, PDFs e desenhos (Cloud Storage), configuração remota (Remote Config), servidores dos Leitores Automáticos e do processo de exclusão de conta | Conta, dados acadêmicos, registros e perfil do Planner, caderno, fotos, PDFs, desenhos, dados técnicos | Banco de dados, arquivos, cálculo do Planner e exclusão de conta: **Brasil** (São Paulo). Autenticação e Leitores Automáticos: **Estados Unidos**. Configuração remota: infraestrutura global do Google |
 | **Google** (Google Analytics para Firebase) | Estatísticas de uso, se você não desligar | Dados de uso do [item 4.1](#41-google-analytics) | Estados Unidos e outros países |
 | **Google** (AdMob) | Exibição de anúncios não personalizados. Atua como controlador independente | Dados dos anúncios do [item 4.2](#42-anúncios-google-admob) | Estados Unidos e outros países |
 | **Google** (Gemini, pelo Vertex AI) | Inteligência artificial dos Leitores Automáticos e do agente de média, só quando você usa um deles | Arquivo, texto ou mensagem enviada e a regra de cálculo da matéria (sem notas) | Estados Unidos |
@@ -165,7 +180,8 @@ Parte do tratamento acontece fora do Brasil, principalmente nos Estados Unidos, 
 
 | Dado | Por quanto tempo |
 |---|---|
-| Conta, dados acadêmicos, caderno, fotos, PDFs, desenhos, planejador, conquistas e aceite dos Termos | Enquanto a Conta existir. Você pode apagar itens a qualquer momento. |
+| Conta, dados acadêmicos, caderno, fotos, PDFs, desenhos, planejador, faculdade e curso, registros e perfil do Planner, conquistas e aceite dos Termos | Enquanto a Conta existir. Você pode apagar itens a qualquer momento. |
+| Arquivo do cálculo com outros estudantes | Até você desligar a opção ou excluir a Conta, ou por 24 meses sem atualização |
 | Dados da assinatura do Cursus Pro | Enquanto a Conta existir. Ao excluir a Conta, apagamos o seu registro na RevenueCat em até 30 dias. A Apple guarda os dados da compra conforme a política dela. |
 | Arquivos enviados aos Leitores Automáticos | Não são armazenados pelo Cursus. São descartados logo após o processamento. |
 | Dados do Google Analytics | 2 meses, depois são apagados automaticamente pelo Google |
@@ -206,12 +222,15 @@ Pela LGPD (art. 18), você pode pedir a qualquer momento:
 8. **informação** sobre a possibilidade de não consentir e as consequências da recusa;
 9. **revogação do consentimento**;
 10. **oposição** a tratamento feito com base em outra hipótese legal, se houver descumprimento da LGPD;
-11. **revisão** de decisões tomadas unicamente com base em tratamento automatizado. Hoje o Cursus não toma decisões desse tipo.
+11. **revisão** de decisões tomadas unicamente com base em tratamento automatizado. O plano do Planner, inclusive quando se adapta ao seu ritmo, é uma sugestão montada automaticamente: você pode ver o que o app entendeu, mudar, recomeçar ou desligar ([item 2.1](#21-como-o-planner-aprende-com-o-seu-ritmo)) e pedir revisão pelo e-mail abaixo.
 
 **Como exercer:**
 - **No próprio app:**
   - editar ou apagar qualquer matéria, nota, aula, anotação, foto, PDF ou compromisso;
   - desconectar o Calendário do planejador;
+  - ver o seu ritmo, desligar a adaptação ou recomeçar em *Planner → Planejamento → Seu ritmo*;
+  - entrar ou sair do cálculo com outros estudantes em *Perfil → Privacidade → Ajude a melhorar o Planner*;
+  - mudar a faculdade e o curso em *Perfil → Faculdade e curso*;
   - desativar o Google Analytics em *Perfil → Privacidade*;
   - mudar o consentimento dos anúncios em *Perfil → Privacidade → Privacidade dos anúncios* (quando o formulário do Google se aplica à sua região);
   - revogar permissões nos Ajustes do sistema;
@@ -237,7 +256,7 @@ Adotamos medidas técnicas e administrativas para proteger os seus dados:
 
 - toda comunicação entre o app e os servidores é criptografada (HTTPS/TLS), e os dados ficam criptografados em repouso nos servidores do Google;
 - login apenas pela Apple ou pelo Google, sem senha guardada por nós;
-- regras de acesso que permitem que **só você**, autenticado, leia e altere os seus dados. Nenhum dado é público e não há compartilhamento entre usuários;
+- regras de acesso que permitem que **só você**, autenticado, leia e altere os seus dados. Nenhum dado é público e não há compartilhamento entre usuários: do cálculo do [item 2.1](#21-como-o-planner-aprende-com-o-seu-ritmo) só saem médias de grupos;
 - acesso administrativo restrito aos integrantes da equipe que precisam dele.
 
 Nenhum sistema é totalmente imune a falhas. Se acontecer um incidente de segurança que possa trazer risco ou dano relevante a você, vamos comunicar a ANPD e as pessoas afetadas em até **3 dias úteis**, como determina a Resolução CD/ANPD nº 15/2024.

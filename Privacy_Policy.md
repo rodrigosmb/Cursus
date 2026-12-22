@@ -22,6 +22,7 @@ It applies to the Cursus app for iPhone, iPad and Mac and, when available, to th
 - If you subscribe to **Cursus Pro**, the purchase is made through the App Store and Apple handles the payment. RevenueCat, which manages subscriptions for us, receives only your Account's internal identifier and the subscription data, **never your card details** ([item 7](#7-who-we-share-data-with)).
 - **Automatic Attendance** uses your location **only on the device**. Your position is not sent to us.
 - If you connect the device **Calendar** to the planner, events are read **only on the device**, to avoid scheduling conflicts. They are not sent to us.
+- The **Planner** can learn your study pace, when this feature is available. You can turn this adaptation off, and your numbers are only combined with other students' **if you turn that option on** ([section 2.1](#21-how-the-planner-learns-your-pace)).
 - You can **delete your account and all your data from our servers** in the app itself, at any time.
 - Cursus is for people **aged 18 or older**.
 
@@ -49,6 +50,10 @@ The LGPD requires every processing of data to have a purpose and a legal basis (
 | **Planner:** exams and assignments (title, date, type, content, weight, difficulty), generated study sessions, personal appointments (title, days, times), daily routine (wake-up, bedtime and meal times) and planning settings (study time per day, study days of the week and whether the Planner is on) | You and the app itself, which generates the plan | Build and update your study plan | Performance of a contract (V) |
 | **Goal and attention per course:** two answers from 1 to 3 (what you want from the course and how much attention it needs), with the date of the answer and the history of changes, no free text | You | Personalize your study plan | Performance of a contract (V) |
 | **Achievements** (when the feature is available in your app): the ones you earned, with the semester, date and city of each, and whether you have opened it; and what the app needs to remember to award each one only once: the date achievements started counting for you, what you had already met on that day, the latest grade forecast for each course and the date of a study habit adjustment | The app itself, from your academic and planner data | Recognize your progress and show your collection on your devices | Performance of a contract (V) |
+| **College and program** (optional, when the feature is available): the college and program you pick from the Brazilian Higher Education Census (INEP) list or type in, or that you are preparing for college or taking another kind of course | You | Show it in your profile, start the Planner with the typical pace of people in a program like yours and pick the first city of your achievements | Performance of a contract (V) |
+| **Planner records** (when the feature is available): when a suggested session was shown to you, with its time, duration and how full the day was; when a recalculation replaced a session; when you moved or resized one, with before and after; and, per day, how many free minutes there were and whether there was an open goal or a nearby exam. No titles, course names or free text | The app itself | Learn your study pace ([section 2.1](#21-how-the-planner-learns-your-pace)) | Performance of a contract (V) |
+| **Pace profile** (when the feature is available): how much you usually study per day, on which days and times you complete the most, how far ahead of exams you start and how you handle long sessions and busy days | Calculated on our servers from the Planner records, completed sessions and your exams | Fit the study plan to you and show what the app understood | Performance of a contract (V) |
+| **Calculation with other students** (only if you turn on *Help improve the Planner*): your program and numbers about your studying, under a random code, with no name, email, courses, titles or exact dates | The app and our servers | Calculate group averages and improve the Planner for everyone ([section 2.1](#21-how-the-planner-learns-your-pace)) | Consent (I) |
 | **Reading count:** how many times per semester you used each Auto Reader | The app | Apply the free usage limit | Performance of a contract (V) and legitimate interest (IX), to prevent abuse |
 | **Cursus Pro subscription:** Account's internal identifier, plan, subscription status, purchase, renewal and expiration dates, store country, App Store transaction identifiers and technical device data (system and app version, language) | App Store and RevenueCat, when you subscribe or open the app signed in | Unlock the Cursus Pro benefits, confirm purchases and restore the subscription ([item 7](#7-who-we-share-data-with)) | Performance of a contract (V) |
 | **Files and texts sent to the Auto Readers:** photo of the schedule, PDF or photos of the syllabus, text or photo of the grading criteria, messages to the grade agent and the course's grading rule (without grades) | You | Generate the draft you asked for, for you to review ([item 6](#6-auto-readers-artificial-intelligence)) | Performance of a contract (V) |
@@ -69,6 +74,16 @@ The LGPD requires every processing of data to have a purpose and a legal basis (
 **Third-party data:** if you enter data about other people, such as a teacher's name or a photo of a board with faces, you are responsible for having the right to do so. Use this data only for your personal study.
 
 **Sharing achievements:** the image is created on your device. The image of an achievement carries its title and text; the image of a semester carries the achievements earned and the total number of sessions and study hours. Neither carries your name, grades, courses or absences. It only leaves the device if you tap share and choose a destination, and it is not sent to us.
+
+### 2.1 How the Planner learns your pace
+
+This feature is being released gradually: while it does not appear in your app, nothing in this section happens.
+
+- **Your pace profile** is calculated on our servers in Brazil, from your data only, and is redone about once a week. It changes how much study the Planner puts on each day and at what times. You can see what the app understood in *Planner → Planning → Your pace*.
+- **You are in control.** On the same screen you can change the intensity, restart the learning or turn off *Adapt to my pace*. With it off, the plan goes back to using only what you declared, the server stops calculating the profile and sends nothing new to the group calculation. The Planner records stay in your Account.
+- **Comparison group.** To know whether the adaptation really helps, some Accounts may keep an unchanged plan for a while, and the Planner may suggest a little more study on one randomly chosen weekday.
+- **Calculation with other students** (*Profile → Privacy → Help improve the Planner*) is **off** by default and only uses what happens after you turn it on. It takes your program and college codes and numbers about your study days and sessions, dated only by week and weekday: suggested and studied minutes, free time range, part of the day, duration, adjustments, how far ahead of exams you start and whether you finished. Our team runs this calculation on a temporary copy of these files, deleted right after. What comes back to the app are averages of groups with **10 or more people**, which identify no one.
+- **Leaving** is the same switch: your file is deleted in the next daily run and stays out of future calculations. Averages already calculated are not redone.
 
 ## 3. Data kept on your device
 
@@ -125,7 +140,7 @@ Cursus only asks for access to device features when you use the function that ne
 - **Calendar**, for the planner (optional):
   - When you connect the Calendar, the system asks for access to your events, and you choose which calendars Cursus may take into account.
   - The app reads events from these calendars **only on the device**, so it does not schedule study sessions during busy times. The planner uses only the start and end of each event.
-  - **Events are not sent to our servers.** Only the resulting study plan is saved in your Account.
+  - **Events are not sent to our servers.** Your Account keeps the resulting study plan and, when the Planner is learning your pace, the total free minutes of each day, without the events ([section 2.1](#21-how-the-planner-learns-your-pace)).
   - If you choose to import an event that looks like an assessment, the app copies **only its title and date** to the course, in your Account. This only happens through your own action, event by event. The “completed” and “ignored” marks on events stay on the device only.
   - You can disconnect the Calendar in the app or revoke the permission in Settings at any time.
 - **Notifications**: to let you know about absences recorded automatically. These notifications are generated on the device itself.
@@ -147,7 +162,7 @@ The Auto Readers turn a photo of the class schedule or the syllabus (PDF or phot
 
 | Partner | Service | Data | Where |
 |---|---|---|---|
-| **Google** (Firebase and Google Cloud) | Sign-in, database (Cloud Firestore), storage of photos, PDFs and drawings (Cloud Storage), remote configuration (Remote Config), servers for the Auto Readers and the account deletion process | Account, academic data, notebook, photos, PDFs, drawings, technical data | Database, files and account deletion: **Brazil** (São Paulo). Authentication and Auto Readers: **United States**. Remote configuration: Google's global infrastructure |
+| **Google** (Firebase and Google Cloud) | Sign-in, database (Cloud Firestore), storage of photos, PDFs and drawings (Cloud Storage), remote configuration (Remote Config), servers for the Auto Readers and the account deletion process | Account, academic data, Planner records and profile, notebook, photos, PDFs, drawings, technical data | Database, files, Planner calculation and account deletion: **Brazil** (São Paulo). Authentication and Auto Readers: **United States**. Remote configuration: Google's global infrastructure |
 | **Google** (Google Analytics for Firebase) | Usage statistics, unless you turn it off | Usage data in [item 4.1](#41-google-analytics) | United States and other countries |
 | **Google** (AdMob) | Display of non-personalized ads. Acts as an independent controller | Ad data in [item 4.2](#42-ads-google-admob) | United States and other countries |
 | **Google** (Gemini, through Vertex AI) | Artificial intelligence for the Auto Readers and the grade agent, only when you use one of them | File, text or message sent and the course's grading rule (without grades) | United States |
@@ -167,7 +182,8 @@ Part of the processing takes place outside Brazil, mainly in the United States, 
 
 | Data | How long |
 |---|---|
-| Account, academic data, notebook, photos, PDFs, drawings, planner, achievements and acceptance of the Terms | While the Account exists. You can delete items at any time. |
+| Account, academic data, notebook, photos, PDFs, drawings, planner, college and program, Planner records and profile, achievements and acceptance of the Terms | While the Account exists. You can delete items at any time. |
+| File for the calculation with other students | Until you turn the option off or delete the Account, or for 24 months without an update |
 | Cursus Pro subscription data | While the Account exists. When you delete the Account, we erase your record at RevenueCat within 30 days. Apple keeps the purchase data under its own policy. |
 | Files sent to the Auto Readers | Not stored by Cursus. They are discarded right after processing. |
 | Google Analytics data | 2 months, then deleted automatically by Google |
@@ -208,12 +224,15 @@ Under the LGPD (art. 18), you can request at any time:
 8. **information** about the possibility of not giving consent and the consequences of refusing;
 9. **withdrawal of consent**;
 10. **objection** to processing carried out on another legal basis, if the LGPD is not being complied with;
-11. **review** of decisions made solely on the basis of automated processing. Cursus does not currently make decisions of this kind.
+11. **review** of decisions made solely on the basis of automated processing. The Planner plan, including when it adapts to your pace, is a suggestion built automatically: you can see what the app understood, change it, restart or turn it off ([section 2.1](#21-how-the-planner-learns-your-pace)) and ask for a review at the email below.
 
 **How to exercise them:**
 - **In the app itself:**
   - edit or delete any course, grade, class, note, photo, PDF or appointment;
   - disconnect the Calendar from the planner;
+  - see your pace, turn the adaptation off or restart it in *Planner → Planning → Your pace*;
+  - join or leave the calculation with other students in *Profile → Privacy → Help improve the Planner*;
+  - change your college and program in *Profile → College and program*;
   - turn off Google Analytics in *Profile → Privacy*;
   - change your ad consent in *Profile → Privacy → Ad Privacy* (when Google's form applies to your region);
   - revoke permissions in Settings;
@@ -239,7 +258,7 @@ We take technical and administrative measures to protect your data:
 
 - all communication between the app and the servers is encrypted (HTTPS/TLS), and data is encrypted at rest on Google's servers;
 - sign-in only through Apple or Google, with no password stored by us;
-- access rules that allow **only you**, once authenticated, to read and change your data. No data is public and there is no sharing between users;
+- access rules that allow **only you**, once authenticated, to read and change your data. No data is public and there is no sharing between users: only group averages come out of the calculation in [section 2.1](#21-how-the-planner-learns-your-pace);
 - administrative access restricted to the team members who need it.
 
 No system is completely immune to failures. If a security incident occurs that may pose a relevant risk or harm to you, we will notify the ANPD and the affected people within **3 business days**, as required by ANPD Resolution CD/ANPD No. 15/2024.
