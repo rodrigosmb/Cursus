@@ -1,12 +1,12 @@
 # Política de Privacidade do Cursus
 
 **Versão:** 1.2
-**Última atualização:** 30 de novembro de 2026
+**Última atualização:** 22 de dezembro de 2026
 **Vigência:** a partir de 15 de dezembro de 2026
 
 Esta Política explica quais dados pessoais o Cursus trata, para quê, com quem compartilha, por quanto tempo guarda e como você exerce os seus direitos. Ela segue a Lei Geral de Proteção de Dados Pessoais (LGPD, Lei 13.709/2018), o Marco Civil da Internet (Lei 12.965/2014) e o Código de Defesa do Consumidor (Lei 8.078/1990), e faz parte dos [Termos de Uso](Termos_de_uso.md).
 
-Ela vale para o aplicativo Cursus para iOS e, quando estiver disponível, para o site do Cursus (juntos, a "**Plataforma**").
+Ela vale para o aplicativo Cursus para iPhone, iPad e Mac e, quando estiver disponível, para o site do Cursus (juntos, a "**Plataforma**").
 
 ---
 
@@ -14,12 +14,12 @@ Ela vale para o aplicativo Cursus para iOS e, quando estiver disponível, para o
 
 - Você entra com a sua conta **Apple ou Google**. Não pedimos nem guardamos senha.
 - Guardamos o que você cadastra para organizar a sua vida acadêmica: matérias, notas, faltas, aulas, caderno, fotos, PDFs e agenda. **Esses dados ficam no Brasil**, em servidores do Google Cloud em São Paulo.
-- **Não vendemos os seus dados e não rastreamos você** entre apps e sites de outras empresas. O app exibe **anúncios não personalizados**, que não usam o seu perfil nem o seu conteúdo ([item 4.2](#42-anúncios-google-admob)).
+- **Não vendemos os seus dados e não rastreamos você** entre apps e sites de outras empresas. No iPhone e no iPad, o app exibe **anúncios não personalizados**, que não usam o seu perfil nem o seu conteúdo ([item 4.2](#42-anúncios-google-admob)). No Mac não há anúncios.
 - O **Google Analytics** coleta dados de uso que não identificam você, para melhorar o app, e você pode desligá-lo a qualquer momento no Perfil.
 - Os **Leitores Automáticos** enviam a foto, o PDF ou o texto que você escolher para a inteligência artificial do Google, nos Estados Unidos, só quando você usa um Leitor. O Cursus não guarda esse conteúdo.
 - Se você assinar o **Cursus Pro**, a compra é feita pela App Store e a Apple trata o pagamento. A RevenueCat, que gerencia as assinaturas para nós, recebe só o identificador interno da sua Conta e os dados da assinatura, **nunca os dados do cartão** ([item 7](#7-com-quem-compartilhamos)).
 - A **Presença Automática** usa a sua localização **apenas no aparelho**. A sua posição não é enviada para nós.
-- Se você conectar o **Calendário** do iPhone ao planejador, os eventos são lidos **apenas no aparelho**, para evitar conflito de horários. Eles não são enviados para nós.
+- Se você conectar o **Calendário** do aparelho ao planejador, os eventos são lidos **apenas no aparelho**, para evitar conflito de horários. Eles não são enviados para nós.
 - Você pode **excluir a sua conta e todos os dados dos nossos servidores** pelo próprio app, a qualquer momento.
 - O Cursus é para **maiores de 18 anos**.
 
@@ -42,17 +42,18 @@ A LGPD exige que todo tratamento de dados tenha uma finalidade e uma base legal 
 | **Aceite:** versão aceita dos Termos e da Política e data do aceite | Você, no cadastro | Comprovar o aceite | Cumprimento de obrigação legal (II) e exercício regular de direitos (VI) |
 | **Dados acadêmicos:** matérias (nome, código, cor, período, carga horária, limite de faltas), horários de aula, avaliações, notas, pesos, fórmula de média e nota mínima, simulações de nota, resumo e tópicos do plano de ensino, ordem dos blocos na tela da matéria | Você | Prestar o serviço: organizar matérias, calcular médias e faltas, prever notas | Execução de contrato (V) |
 | **Aulas e caderno:** nome e data da aula, anotações e caderno (texto formatado, listas e recortes), fotos e legendas, PDFs anexados e desenhos feitos à mão no iPad. O mesmo vale para o caderno geral de cada matéria | Você | Guardar o seu histórico de aulas e as suas anotações | Execução de contrato (V) |
-| **Presença:** registros diários de presença ou falta e horários | Você ou a Presença Automática | Controlar faltas | Execução de contrato (V) |
+| **Presença:** registros diários de presença ou falta e horários | Você ou a Presença Automática (só no iPhone) | Controlar faltas | Execução de contrato (V) |
 | **Locais de aula:** nome e coordenadas que você escolhe no mapa | Você | Exibir o local e permitir a Presença Automática | Execução de contrato (V) |
 | **Planejador:** provas e trabalhos (título, data, tipo, conteúdo, peso, dificuldade), sessões de estudo geradas, compromissos pessoais (título, dias, horários), rotina diária (horários de acordar, dormir e das refeições) e ajustes do planejamento (tempo de estudo por dia, dias da semana de estudo e se o Planner está ligado) | Você e o próprio app, que gera o plano | Montar e atualizar o seu plano de estudos | Execução de contrato (V) |
 | **Objetivo e atenção por disciplina:** duas respostas de 1 a 3 (o que você quer da disciplina e quanta atenção ela precisa), com a data da resposta e o histórico de mudanças, sem texto livre | Você | Personalizar o seu plano de estudos | Execução de contrato (V) |
+| **Conquistas** (quando o recurso estiver liberado no seu app): as que você ganhou, com o semestre, a data e a cidade de cada uma, e se você já a abriu; e o que o app precisa lembrar para conceder cada uma só uma vez: a data em que as conquistas começaram a contar para você, o que você já tinha cumprido nesse dia, a última previsão de nota de cada disciplina e a data de um ajuste de hábito de estudo | O próprio app, a partir dos seus dados acadêmicos e do planejador | Reconhecer o seu avanço e mostrar a sua coleção nos seus aparelhos | Execução de contrato (V) |
 | **Contagem de leituras:** quantas vezes por semestre você usou cada Leitor Automático | O app | Aplicar o limite gratuito de uso | Execução de contrato (V) e legítimo interesse (IX), para evitar abuso |
-| **Assinatura do Cursus Pro:** identificador interno da Conta, plano, situação da assinatura, datas de compra, renovação e expiração, país da loja, identificadores da transação da App Store e dados técnicos do aparelho (versão do iOS e do app, idioma) | App Store e RevenueCat, quando você assina ou abre o app logado | Liberar os benefícios do Cursus Pro, confirmar compras e restaurar a assinatura ([item 7](#7-com-quem-compartilhamos)) | Execução de contrato (V) |
+| **Assinatura do Cursus Pro:** identificador interno da Conta, plano, situação da assinatura, datas de compra, renovação e expiração, país da loja, identificadores da transação da App Store e dados técnicos do aparelho (versão do sistema e do app, idioma) | App Store e RevenueCat, quando você assina ou abre o app logado | Liberar os benefícios do Cursus Pro, confirmar compras e restaurar a assinatura ([item 7](#7-com-quem-compartilhamos)) | Execução de contrato (V) |
 | **Arquivos e textos enviados aos Leitores Automáticos:** foto da grade, PDF ou fotos do plano de ensino, texto ou foto do critério de média, mensagens ao agente de média e a regra de cálculo da matéria (sem notas) | Você | Gerar o rascunho que você pediu, para você revisar ([item 6](#6-leitores-automáticos-inteligência-artificial)) | Execução de contrato (V) |
-| **Localização do aparelho** (só no aparelho) | Sensores do iPhone, se você permitir | Presença Automática ([item 5](#5-permissões-do-aparelho)) | Consentimento (I) |
-| **Eventos do Calendário** (só no aparelho) | App Calendário do iOS, se você conectar e permitir | Evitar que o planejador marque estudo em horários ocupados ([item 5](#5-permissões-do-aparelho)) | Consentimento (I) |
-| **Dados de uso do app:** eventos como telas abertas e resultado das leituras, identificador de instalação do app, modelo do aparelho, versão do iOS e do app, idioma, país ou região aproximada | Google Analytics, se você não desligar | Entender como o app é usado e melhorá-lo ([item 4.1](#41-google-analytics)) | Legítimo interesse (IX) |
-| **Dados dos anúncios:** endereço IP, identificadores técnicos do aparelho e do app (sem o identificador de publicidade, o IDFA), modelo do aparelho, versão do iOS e do app, idioma, região aproximada e interação com o anúncio (exibição e toque) | Google AdMob, quando um anúncio é carregado | Exibir anúncios, limitar repetições, medir resultados e prevenir fraude ([item 4.2](#42-anúncios-google-admob)) | Consentimento (I), onde a lei exige (Europa e Reino Unido, pelo formulário do Google); legítimo interesse (IX) nos demais lugares |
+| **Localização do aparelho** (só no aparelho) | Sensores do aparelho, se você permitir | Presença Automática ([item 5](#5-permissões-do-aparelho)) | Consentimento (I) |
+| **Eventos do Calendário** (só no aparelho) | App Calendário do sistema, se você conectar e permitir | Evitar que o planejador marque estudo em horários ocupados ([item 5](#5-permissões-do-aparelho)) | Consentimento (I) |
+| **Dados de uso do app:** eventos como telas abertas e resultado das leituras, identificador de instalação do app, modelo do aparelho, versão do sistema e do app, idioma, país ou região aproximada | Google Analytics, se você não desligar | Entender como o app é usado e melhorá-lo ([item 4.1](#41-google-analytics)) | Legítimo interesse (IX) |
+| **Dados dos anúncios:** endereço IP, identificadores técnicos do aparelho e do app (sem o identificador de publicidade, o IDFA), modelo do aparelho, versão do sistema e do app, idioma, região aproximada e interação com o anúncio (exibição e toque) | Google AdMob, quando um anúncio é carregado (no iPhone e no iPad) | Exibir anúncios, limitar repetições, medir resultados e prevenir fraude ([item 4.2](#42-anúncios-google-admob)) | Consentimento (I), onde a lei exige (Europa e Reino Unido, pelo formulário do Google); legítimo interesse (IX) nos demais lugares |
 | **Dados técnicos e de segurança:** endereço IP, data e hora de acesso, identificadores técnicos do Firebase, registros de erro dos servidores | Gerados automaticamente quando o app se conecta aos servidores | Manter a Plataforma segura e funcionando, investigar falhas e abusos | Legítimo interesse (IX) e cumprimento de obrigação legal (II) |
 | **Contato com o suporte:** e-mail, nome e o conteúdo da mensagem | Você, quando nos escreve | Responder aos seus pedidos, inclusive os de privacidade | Execução de contrato (V), obrigação legal (II) e exercício regular de direitos (VI) |
 | **Registro de exclusão de conta:** identificador interno, situação do pedido e datas, sem nome nem e-mail | Gerado quando você exclui a Conta | Garantir que a exclusão foi concluída e impedir que sessões antigas recriem dados | Legítimo interesse (IX) e exercício regular de direitos (VI) |
@@ -65,9 +66,11 @@ A LGPD exige que todo tratamento de dados tenha uma finalidade e uma base legal 
 
 **Dados de terceiros:** se você inserir dados de outras pessoas, como o nome de um professor ou a foto de um quadro com rostos, você é responsável por ter o direito de fazer isso. Use esses dados só para o seu estudo pessoal.
 
+**Compartilhar conquistas:** a imagem é montada no seu aparelho. A de uma conquista leva o título e o texto dela; a do semestre, as conquistas ganhas e o total de sessões e de horas de estudo. Nenhuma leva o seu nome, notas, disciplinas ou faltas. Ela só sai do aparelho se você tocar em compartilhar e escolher um destino, e não é enviada a nós.
+
 ## 3. Dados guardados no seu aparelho
 
-Para funcionar sem internet e mais rápido, o app guarda no seu iPhone:
+Para funcionar sem internet e mais rápido, o app guarda no seu aparelho:
 
 - a sessão de login, no Keychain do iOS;
 - uma cópia dos seus dados acadêmicos, das fotos, dos PDFs e dos desenhos;
@@ -85,7 +88,7 @@ Esses dados ficam só no aparelho e são apagados quando você apaga o app. Ao s
 Usamos o **Google Analytics para Firebase** para saber como o app é usado, por exemplo quais telas são mais abertas e se os Leitores Automáticos funcionam bem, e assim melhorar o Cursus.
 
 - **Por legítimo interesse, e você pode desligar.** A coleta vem ligada, porque serve só para melhorar o próprio app, com dados que não identificam você e que não são usados para anúncios (LGPD, art. 7º, IX, e art. 10). Se não quiser, desmarque *Perfil → Privacidade → Ajude a melhorar o Cursus*, com ou sem conta. A coleta para na hora, vale para o aparelho e não limita nenhum recurso.
-- **O que é enviado:** eventos de uso (como "tela de matérias aberta", "login com Apple escolhido", "leitura concluída" ou "leitura com erro") e dados técnicos que o próprio SDK coleta: identificador de instalação do app, modelo do aparelho, versão do iOS e do app, idioma, país ou região aproximada, data da primeira abertura, duração e número de sessões.
+- **O que é enviado:** eventos de uso (como "tela de matérias aberta", "login com Apple escolhido", "leitura concluída" ou "leitura com erro") e dados técnicos que o próprio SDK coleta: identificador de instalação do app, modelo do aparelho, versão do sistema e do app, idioma, país ou região aproximada, data da primeira abertura, duração e número de sessões.
 - **O que não é enviado:** nome, e-mail, nomes de matérias, notas, anotações, fotos, localização precisa ou o conteúdo das leituras. Também não associamos os dados do Analytics à sua Conta.
 - **Sem publicidade no Analytics:** os recursos de publicidade do Google Analytics continuam desativados e o app não usa o identificador de publicidade (IDFA). Os anúncios do app funcionam de forma separada, como descrito no [item 4.2](#42-anúncios-google-admob).
 - **Onde e por quanto tempo:** os dados são processados pelo Google, inclusive nos Estados Unidos ([item 7](#7-com-quem-compartilhamos)). Os dados de eventos são guardados por **2 meses** e depois apagados automaticamente. Quando você desativa a coleta ou exclui a Conta, o identificador de instalação é redefinido.
@@ -96,28 +99,29 @@ Usamos o **Google Analytics para Firebase** para saber como o app é usado, por 
 O Cursus é gratuito e exibe **anúncios discretos**, fornecidos pelo **Google AdMob**, em um espaço do Resumo, da lista de disciplinas e da tela de cada disciplina. Quem assina o Cursus Pro não vê anúncios.
 
 - **Não personalizados.** Os anúncios não usam o seu perfil de interesses nem o seu histórico em outros apps. Também não usamos o seu conteúdo (matérias, notas, anotações, fotos, localização) para escolher anúncios, e nada disso é enviado ao Google com essa finalidade. O app não pede autorização para rastrear você e não acessa o identificador de publicidade (IDFA).
-- **O que o Google recebe:** endereço IP, identificadores técnicos do aparelho e do app, modelo do aparelho, versão do iOS e do app, idioma, região aproximada e a interação com o anúncio. O Google usa esses dados para exibir o anúncio, limitar repetições, medir resultados e prevenir fraude.
+- **O que o Google recebe:** endereço IP, identificadores técnicos do aparelho e do app, modelo do aparelho, versão do sistema e do app, idioma, região aproximada e a interação com o anúncio. O Google usa esses dados para exibir o anúncio, limitar repetições, medir resultados e prevenir fraude.
 - **O Google é controlador independente** desses dados de publicidade, conforme a [política do Google](https://policies.google.com/technologies/ads?hl=pt-BR) e os [termos do AdMob](https://admob.google.com/home/terms/). Os dados podem ser tratados nos Estados Unidos e em outros países.
 - **Europa e Reino Unido:** nessas regiões, o app mostra o formulário de consentimento do Google (Google UMP) antes de pedir qualquer anúncio. Se você recusar, nenhum anúncio é carregado. Você pode mudar a escolha em *Perfil → Privacidade → Privacidade dos anúncios*.
 - **Onde aparecem:** entre as disciplinas do Resumo, no fim da lista de disciplinas (só para quem tem 3 ou mais) e na tela de cada disciplina, nunca durante uma busca. Não há anúncios dentro das aulas, do caderno nem das telas de conta. Quando não há anúncio para mostrar, o mesmo espaço pode exibir uma divulgação do próprio Cursus Pro, também com o selo **"Anúncio"**, que não envia nenhum dado ao Google.
+- No Mac, o Cursus não mostra anúncios.
 - Os anúncios sempre aparecem identificados com o selo **"Anúncio"**. Tocar em um anúncio leva você para fora do app, a um site ou à App Store, e o que acontece lá é responsabilidade do anunciante.
 
 ## 5. Permissões do aparelho
 
-O Cursus só pede acesso a recursos do iPhone quando você usa a função que precisa deles. Você pode negar ou revogar qualquer permissão nos **Ajustes do iOS**, e o resto do app continua funcionando.
+O Cursus só pede acesso a recursos do aparelho quando você usa a função que precisa deles. Você pode negar ou revogar qualquer permissão nos **Ajustes do sistema** (no Mac, em Ajustes do Sistema), e o resto do app continua funcionando.
 
-- **Localização**, para a Presença Automática (opcional):
+- **Localização**, para a Presença Automática (opcional, só no iPhone):
   - Quando você ativa a Presença Automática numa matéria, o app cria uma área de cerca de 50 metros em volta do local da aula.
-  - Durante o horário da aula, o iOS avisa o app se você entrou ou saiu dessa área, e o app registra presença ou falta.
+  - Durante o horário da aula, o sistema avisa o app se você entrou ou saiu dessa área, e o app registra presença ou falta.
   - Para funcionar com o app fechado, é preciso a permissão "Sempre".
   - **A sua posição não é enviada aos nossos servidores e não guardamos histórico de deslocamento.** Só o resultado (presente ou falta) entra no registro de presença da matéria.
   - Você pode desativar a Presença Automática no app ou mudar a permissão nos Ajustes a qualquer momento.
   - A localização e o monitoramento de áreas são feitos pelos Serviços de Localização do iOS, que a Apple opera conforme a [Política de Privacidade da Apple](https://www.apple.com/br/legal/privacy/).
-- **Câmera**: para fotografar o quadro ou materiais da aula e, se você quiser, a grade ou o plano de ensino para os Leitores Automáticos.
-- **Fotos**: o app usa o seletor do iOS, então só tem acesso às fotos que você escolher, e não à sua biblioteca inteira.
-- **Arquivos**: para anexar PDFs às aulas e ao caderno e para enviar o plano de ensino aos Leitores Automáticos. O app usa o seletor do iOS e só acessa os arquivos que você escolher.
+- **Câmera** (no iPhone e no iPad): para fotografar o quadro ou materiais da aula e, se você quiser, a grade ou o plano de ensino para os Leitores Automáticos.
+- **Fotos**: o app usa o seletor do sistema, então só tem acesso às fotos que você escolher, e não à sua biblioteca inteira.
+- **Arquivos**: para anexar PDFs às aulas e ao caderno e para enviar o plano de ensino aos Leitores Automáticos. O app usa o seletor do sistema e só acessa os arquivos que você escolher.
 - **Calendário**, para o planejador (opcional):
-  - Quando você conecta o Calendário, o iOS pede acesso aos seus eventos, e você escolhe quais agendas o Cursus pode considerar.
+  - Quando você conecta o Calendário, o sistema pede acesso aos seus eventos, e você escolhe quais agendas o Cursus pode considerar.
   - O app lê os eventos dessas agendas **apenas no aparelho**, para não marcar sessões de estudo em horários ocupados. O planejador usa só o início e o fim de cada evento.
   - **Os eventos não são enviados aos nossos servidores.** Só o plano de estudos resultante fica salvo na sua Conta.
   - Se você escolher importar um evento que parece uma avaliação, o app copia **só o título e a data** dele para a disciplina, na sua Conta. Isso só acontece por uma ação sua, evento a evento. As marcas de “concluído” e de “ignorado” dos eventos ficam apenas no aparelho.
@@ -161,7 +165,7 @@ Parte do tratamento acontece fora do Brasil, principalmente nos Estados Unidos, 
 
 | Dado | Por quanto tempo |
 |---|---|
-| Conta, dados acadêmicos, caderno, fotos, PDFs, desenhos, planejador e aceite dos Termos | Enquanto a Conta existir. Você pode apagar itens a qualquer momento. |
+| Conta, dados acadêmicos, caderno, fotos, PDFs, desenhos, planejador, conquistas e aceite dos Termos | Enquanto a Conta existir. Você pode apagar itens a qualquer momento. |
 | Dados da assinatura do Cursus Pro | Enquanto a Conta existir. Ao excluir a Conta, apagamos o seu registro na RevenueCat em até 30 dias. A Apple guarda os dados da compra conforme a política dela. |
 | Arquivos enviados aos Leitores Automáticos | Não são armazenados pelo Cursus. São descartados logo após o processamento. |
 | Dados do Google Analytics | 2 meses, depois são apagados automaticamente pelo Google |
@@ -210,7 +214,7 @@ Pela LGPD (art. 18), você pode pedir a qualquer momento:
   - desconectar o Calendário do planejador;
   - desativar o Google Analytics em *Perfil → Privacidade*;
   - mudar o consentimento dos anúncios em *Perfil → Privacidade → Privacidade dos anúncios* (quando o formulário do Google se aplica à sua região);
-  - revogar permissões nos Ajustes do iOS;
+  - revogar permissões nos Ajustes do sistema;
   - excluir a Conta em *Perfil → Excluir conta*.
 - **Por e-mail**, em cursusapp06@gmail.com, para os demais pedidos, inclusive acesso e cópia dos dados. Para proteger você, podemos pedir que o pedido seja enviado pelo mesmo e-mail da Conta ou que você confirme a sua identidade de outra forma.
 

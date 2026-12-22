@@ -1,14 +1,14 @@
 # Cursus Privacy Policy
 
 **Version:** 1.2
-**Last updated:** November 30, 2026
+**Last updated:** December 22, 2026
 **Effective:** from December 15, 2026
 
 > This is a translation of the original Portuguese version. If the two differ, the Portuguese version prevails.
 
 This Policy explains what personal data Cursus handles, for what purpose, with whom it is shared, how long it is kept and how you can exercise your rights. It follows the Brazilian General Data Protection Law (LGPD, Law 13,709/2018), the Brazilian Internet Civil Framework (Law 12,965/2014) and the Brazilian Consumer Protection Code (Law 8,078/1990), and it is part of the [Terms of Use](Terms_of_use.md).
 
-It applies to the Cursus app for iOS and, when available, to the Cursus website (together, the "**Platform**").
+It applies to the Cursus app for iPhone, iPad and Mac and, when available, to the Cursus website (together, the "**Platform**").
 
 ---
 
@@ -21,7 +21,7 @@ It applies to the Cursus app for iOS and, when available, to the Cursus website 
 - The **Auto Readers** send the photo, PDF or text you choose to Google's artificial intelligence, in the United States, only when you use a Reader. Cursus does not keep this content.
 - If you subscribe to **Cursus Pro**, the purchase is made through the App Store and Apple handles the payment. RevenueCat, which manages subscriptions for us, receives only your Account's internal identifier and the subscription data, **never your card details** ([item 7](#7-who-we-share-data-with)).
 - **Automatic Attendance** uses your location **only on the device**. Your position is not sent to us.
-- If you connect the iPhone **Calendar** to the planner, events are read **only on the device**, to avoid scheduling conflicts. They are not sent to us.
+- If you connect the device **Calendar** to the planner, events are read **only on the device**, to avoid scheduling conflicts. They are not sent to us.
 - You can **delete your account and all your data from our servers** in the app itself, at any time.
 - Cursus is for people **aged 18 or older**.
 
@@ -48,13 +48,14 @@ The LGPD requires every processing of data to have a purpose and a legal basis (
 | **Class locations:** name and coordinates you choose on the map | You | Show the location and enable Automatic Attendance | Performance of a contract (V) |
 | **Planner:** exams and assignments (title, date, type, content, weight, difficulty), generated study sessions, personal appointments (title, days, times), daily routine (wake-up, bedtime and meal times) and planning settings (study time per day, study days of the week and whether the Planner is on) | You and the app itself, which generates the plan | Build and update your study plan | Performance of a contract (V) |
 | **Goal and attention per course:** two answers from 1 to 3 (what you want from the course and how much attention it needs), with the date of the answer and the history of changes, no free text | You | Personalize your study plan | Performance of a contract (V) |
+| **Achievements** (when the feature is available in your app): the ones you earned, with the semester, date and city of each, and whether you have opened it; and what the app needs to remember to award each one only once: the date achievements started counting for you, what you had already met on that day, the latest grade forecast for each course and the date of a study habit adjustment | The app itself, from your academic and planner data | Recognize your progress and show your collection on your devices | Performance of a contract (V) |
 | **Reading count:** how many times per semester you used each Auto Reader | The app | Apply the free usage limit | Performance of a contract (V) and legitimate interest (IX), to prevent abuse |
-| **Cursus Pro subscription:** Account's internal identifier, plan, subscription status, purchase, renewal and expiration dates, store country, App Store transaction identifiers and technical device data (iOS and app version, language) | App Store and RevenueCat, when you subscribe or open the app signed in | Unlock the Cursus Pro benefits, confirm purchases and restore the subscription ([item 7](#7-who-we-share-data-with)) | Performance of a contract (V) |
+| **Cursus Pro subscription:** Account's internal identifier, plan, subscription status, purchase, renewal and expiration dates, store country, App Store transaction identifiers and technical device data (system and app version, language) | App Store and RevenueCat, when you subscribe or open the app signed in | Unlock the Cursus Pro benefits, confirm purchases and restore the subscription ([item 7](#7-who-we-share-data-with)) | Performance of a contract (V) |
 | **Files and texts sent to the Auto Readers:** photo of the schedule, PDF or photos of the syllabus, text or photo of the grading criteria, messages to the grade agent and the course's grading rule (without grades) | You | Generate the draft you asked for, for you to review ([item 6](#6-auto-readers-artificial-intelligence)) | Performance of a contract (V) |
-| **Device location** (on the device only) | iPhone sensors, if you allow it | Automatic Attendance ([item 5](#5-device-permissions)) | Consent (I) |
-| **Calendar events** (on the device only) | iOS Calendar app, if you connect and allow it | Keep the planner from scheduling study during busy times ([item 5](#5-device-permissions)) | Consent (I) |
-| **App usage data:** events such as screens opened and reading results, app installation identifier, device model, iOS and app version, language, approximate country or region | Google Analytics, unless you turn it off | Understand how the app is used and improve it ([item 4.1](#41-google-analytics)) | Legitimate interest (IX) |
-| **Ad data:** IP address, technical identifiers of the device and the app (without the advertising identifier, IDFA), device model, iOS and app version, language, approximate region and interaction with the ad (impression and tap) | Google AdMob, when an ad is loaded | Show ads, limit repetition, measure results and prevent fraud ([item 4.2](#42-ads-google-admob)) | Consent (I), where the law requires it (Europe and the United Kingdom, through Google's form); legitimate interest (IX) elsewhere |
+| **Device location** (on the device only) | device sensors, if you allow it | Automatic Attendance, iPhone only ([item 5](#5-device-permissions)) | Consent (I) |
+| **Calendar events** (on the device only) | system Calendar app, if you connect and allow it | Keep the planner from scheduling study during busy times ([item 5](#5-device-permissions)) | Consent (I) |
+| **App usage data:** events such as screens opened and reading results, app installation identifier, device model, system and app version, language, approximate country or region | Google Analytics, unless you turn it off | Understand how the app is used and improve it ([item 4.1](#41-google-analytics)) | Legitimate interest (IX) |
+| **Ad data:** IP address, technical identifiers of the device and the app (without the advertising identifier, IDFA), device model, system and app version, language, approximate region and interaction with the ad (impression and tap) | Google AdMob, when an ad is loaded | Show ads, limit repetition, measure results and prevent fraud ([item 4.2](#42-ads-google-admob)) | Consent (I), where the law requires it (Europe and the United Kingdom, through Google's form); legitimate interest (IX) elsewhere |
 | **Technical and security data:** IP address, date and time of access, Firebase technical identifiers, server error logs | Generated automatically when the app connects to the servers | Keep the Platform secure and running, investigate failures and abuse | Legitimate interest (IX) and compliance with a legal obligation (II) |
 | **Support contact:** email, name and message content | You, when you write to us | Answer your requests, including privacy requests | Performance of a contract (V), legal obligation (II) and regular exercise of rights (VI) |
 | **Account deletion record:** internal identifier, request status and dates, without name or email | Generated when you delete the Account | Make sure deletion was completed and prevent old sessions from recreating data | Legitimate interest (IX) and regular exercise of rights (VI) |
@@ -67,11 +68,13 @@ The LGPD requires every processing of data to have a purpose and a legal basis (
 
 **Third-party data:** if you enter data about other people, such as a teacher's name or a photo of a board with faces, you are responsible for having the right to do so. Use this data only for your personal study.
 
+**Sharing achievements:** the image is created on your device. The image of an achievement carries its title and text; the image of a semester carries the achievements earned and the total number of sessions and study hours. Neither carries your name, grades, courses or absences. It only leaves the device if you tap share and choose a destination, and it is not sent to us.
+
 ## 3. Data kept on your device
 
-To work offline and faster, the app keeps on your iPhone:
+To work offline and faster, the app keeps on your device:
 
-- the sign-in session, in the iOS Keychain;
+- the sign-in session, in the system Keychain;
 - a copy of your academic data, photos, PDFs and drawings;
 - which Calendar calendars you chose to connect to the planner;
 - preferences and Automatic Attendance information, such as course names, times, monitored locations and entry times.
@@ -87,7 +90,7 @@ This data stays only on the device and is erased when you delete the app. When y
 We use **Google Analytics for Firebase** to learn how the app is used, for example which screens are opened most and whether the Auto Readers work well, and so improve Cursus.
 
 - **Based on legitimate interest, and you can turn it off.** Collection is on by default, because it serves only to improve the app itself, with data that does not identify you and is not used for ads (LGPD, art. 7, IX, and art. 10). If you do not want it, turn off *Profile → Privacy → Help improve Cursus*, with or without an account. Collection stops immediately, applies to the device and does not limit any feature.
-- **What is sent:** usage events (such as "courses screen opened", "Apple sign-in chosen", "reading completed" or "reading failed") and technical data collected by the SDK itself: app installation identifier, device model, iOS and app version, language, approximate country or region, date of first launch, and session length and count.
+- **What is sent:** usage events (such as "courses screen opened", "Apple sign-in chosen", "reading completed" or "reading failed") and technical data collected by the SDK itself: app installation identifier, device model, system and app version, language, approximate country or region, date of first launch, and session length and count.
 - **What is not sent:** name, email, course names, grades, notes, photos, precise location or the content of readings. We also do not link Analytics data to your Account.
 - **No advertising in Analytics:** Google Analytics' advertising features remain turned off and the app does not use the advertising identifier (IDFA). The app's ads work separately, as described in [item 4.2](#42-ads-google-admob).
 - **Where and for how long:** the data is processed by Google, including in the United States ([item 7](#7-who-we-share-data-with)). Event data is kept for **2 months** and then deleted automatically. When you turn off collection or delete the Account, the installation identifier is reset.
@@ -98,28 +101,29 @@ We use **Google Analytics for Firebase** to learn how the app is used, for examp
 Cursus is free and shows **discreet ads**, provided by **Google AdMob**, in one slot of the Summary, of the course list and of each course screen. Cursus Pro subscribers see no ads.
 
 - **Non-personalized.** The ads do not use your interest profile or your history in other apps. We also do not use your content (courses, grades, notes, photos, location) to choose ads, and none of it is sent to Google for that purpose. The app does not ask for permission to track you and does not access the advertising identifier (IDFA).
-- **What Google receives:** IP address, technical identifiers of the device and the app, device model, iOS and app version, language, approximate region and your interaction with the ad. Google uses this data to show the ad, limit repetition, measure results and prevent fraud.
+- **What Google receives:** IP address, technical identifiers of the device and the app, device model, system and app version, language, approximate region and your interaction with the ad. Google uses this data to show the ad, limit repetition, measure results and prevent fraud.
 - **Google is an independent controller** of this advertising data, under [Google's policy](https://policies.google.com/technologies/ads?hl=en) and the [AdMob terms](https://admob.google.com/home/terms/). The data may be processed in the United States and other countries.
 - **Europe and the United Kingdom:** in these regions, the app shows Google's consent form (Google UMP) before requesting any ad. If you decline, no ad is loaded. You can change your choice in *Profile → Privacy → Ad Privacy*.
 - **Where they appear:** among the courses in the Summary, at the end of the course list (only for people with 3 or more courses) and on each course screen, never during a search. There are no ads inside classes, the notebook or the account screens. When there is no ad to show, the same slot may show a promotion for Cursus Pro itself, also marked **"Ad"**, which sends no data to Google.
+- On Mac, Cursus shows no ads.
 - Ads are always identified with the **"Ad"** badge. Tapping an ad takes you out of the app, to a website or to the App Store, and what happens there is the advertiser's responsibility.
 
 ## 5. Device permissions
 
-Cursus only asks for access to iPhone features when you use the function that needs them. You can deny or revoke any permission in **iOS Settings**, and the rest of the app keeps working.
+Cursus only asks for access to device features when you use the function that needs them. You can deny or revoke any permission in **Settings** (on Mac, in System Settings), and the rest of the app keeps working.
 
 - **Location**, for Automatic Attendance (optional):
   - When you turn on Automatic Attendance for a course, the app creates an area of about 50 meters around the class location.
-  - During class time, iOS tells the app whether you entered or left this area, and the app records attendance or absence.
+  - During class time, the system tells the app whether you entered or left this area, and the app records attendance or absence.
   - To work with the app closed, the "Always" permission is required.
   - **Your position is not sent to our servers and we do not keep a movement history.** Only the result (present or absent) goes into the course's attendance record.
   - You can turn off Automatic Attendance in the app or change the permission in Settings at any time.
-  - Location and area monitoring are done by iOS Location Services, which Apple operates under the [Apple Privacy Policy](https://www.apple.com/legal/privacy/).
+  - Location and area monitoring are done by the system Location Services, which Apple operates under the [Apple Privacy Policy](https://www.apple.com/legal/privacy/).
 - **Camera**: to photograph the board or class materials and, if you want, the schedule or the syllabus for the Auto Readers.
-- **Photos**: the app uses the iOS picker, so it only has access to the photos you choose, not to your whole library.
-- **Files**: to attach PDFs to classes and the notebook and to send the syllabus to the Auto Readers. The app uses the iOS picker and only accesses the files you choose.
+- **Photos**: the app uses the system picker, so it only has access to the photos you choose, not to your whole library.
+- **Files**: to attach PDFs to classes and the notebook and to send the syllabus to the Auto Readers. The app uses the system picker and only accesses the files you choose.
 - **Calendar**, for the planner (optional):
-  - When you connect the Calendar, iOS asks for access to your events, and you choose which calendars Cursus may take into account.
+  - When you connect the Calendar, the system asks for access to your events, and you choose which calendars Cursus may take into account.
   - The app reads events from these calendars **only on the device**, so it does not schedule study sessions during busy times. The planner uses only the start and end of each event.
   - **Events are not sent to our servers.** Only the resulting study plan is saved in your Account.
   - If you choose to import an event that looks like an assessment, the app copies **only its title and date** to the course, in your Account. This only happens through your own action, event by event. The “completed” and “ignored” marks on events stay on the device only.
@@ -163,7 +167,7 @@ Part of the processing takes place outside Brazil, mainly in the United States, 
 
 | Data | How long |
 |---|---|
-| Account, academic data, notebook, photos, PDFs, drawings, planner and acceptance of the Terms | While the Account exists. You can delete items at any time. |
+| Account, academic data, notebook, photos, PDFs, drawings, planner, achievements and acceptance of the Terms | While the Account exists. You can delete items at any time. |
 | Cursus Pro subscription data | While the Account exists. When you delete the Account, we erase your record at RevenueCat within 30 days. Apple keeps the purchase data under its own policy. |
 | Files sent to the Auto Readers | Not stored by Cursus. They are discarded right after processing. |
 | Google Analytics data | 2 months, then deleted automatically by Google |
@@ -212,7 +216,7 @@ Under the LGPD (art. 18), you can request at any time:
   - disconnect the Calendar from the planner;
   - turn off Google Analytics in *Profile → Privacy*;
   - change your ad consent in *Profile → Privacy → Ad Privacy* (when Google's form applies to your region);
-  - revoke permissions in iOS Settings;
+  - revoke permissions in Settings;
   - delete the Account in *Profile → Delete account*.
 - **By email**, at cursusapp06@gmail.com, for all other requests, including access to and a copy of your data. To protect you, we may ask that the request be sent from the same email as the Account or that you confirm your identity in another way.
 
